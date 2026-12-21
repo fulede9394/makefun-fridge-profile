@@ -1,4 +1,5 @@
 // The fridge has seen things. It writes the profile now.
+// Somewhere behind the pickles, a small cold matchmaker clears its throat.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 type Shelf = { label: string; confession: string };
